@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四迈影院_四迈影院在线选座与影讯_四迈影院会员观影指南</title>
+<meta name="description" content="四迈影院提供每日影讯、在线选座购票、会员储值与包场服务，15个影厅覆盖IMAX杜比全景声，四迈影院官网观影指南一站了解。">
+<meta name="keywords" content="四迈影院,在线选座,影讯,会员观影,包场,IMAX,杜比全景声">
+<meta name="author" content="四迈影院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.simaicinema.example/">
+<meta property="og:title" content="四迈影院_四迈影院在线选座与影讯_四迈影院会员观影指南">
+<meta property="og:description" content="四迈影院每日影讯、在线选座、会员权益与包场服务，15个影厅覆盖IMAX与杜比全景声。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "四迈影院",
+  "url": "https://www.simaicinema.example/",
+  "description": "四迈影院品牌官网，提供每日影讯、在线选座购票、会员储值、包场与亲子观影服务。",
+  "telephone": "400-820-4151",
+  "priceRange": "¥¥",
+  "screeningRoom": 15,
+  "openingHours": "09:00-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星河大道 88 号四迈影城中心 4 层",
+    "addressLocality": "城市中心区",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.simaicinema.example/weibo",
+    "https://www.simaicinema.example/douyin"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "12640"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a63;
+  --brand-2:#1e5fa0;
+  --brand-3:#2f7fd1;
+  --accent:#d8622a;
+  --accent-2:#f0913c;
+  --ink:#1a2333;
+  --ink-2:#3c4a5e;
+  --ink-3:#6b7a90;
+  --line:#dfe6f0;
+  --bg:#f5f8fc;
+  --bg-2:#eaf1fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,58,99,.09);
+  --shadow-lg:0 18px 44px rgba(18,58,99,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none;transition:color .2s}
+a:hover,a:focus-visible{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,1.05rem + 1.2vw,2rem)}
+h3{font-size:clamp(1.08rem,.98rem + .5vw,1.32rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section--alt{background:var(--bg-2)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.5rem;display:block}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:66ch}
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+
+/* 顶部条 */
+.topbar{background:var(--brand);color:#dce9f8;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{display:inline-flex;align-items:center;gap:.4rem}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.32rem;color:var(--brand);display:inline-flex;align-items:center;gap:.55rem;letter-spacing:.02em}
+.logo::before{content:"";width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand-2),var(--brand-3) 60%,var(--accent-2));box-shadow:0 3px 10px rgba(30,95,160,.35)}
+.logo small{font-size:.6rem;font-weight:600;color:var(--ink-3);letter-spacing:.22em;display:block;line-height:1}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600}
+.nav-toggle:hover{background:var(--brand-2)}
+.navlinks{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.navlinks a{display:block;padding:.55rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem}
+.navlinks a:hover,.navlinks a:focus-visible{background:var(--bg-2);color:var(--brand)}
+.navlinks a.active{background:var(--brand-2);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(216,98,42,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c2551f;color:#fff}
+.btn-ghost{border-color:var(--brand-2);color:var(--brand-2);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-2);color:#fff}
+.btn-sm{padding:.42rem .9rem;font-size:.84rem;border-width:1.5px}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(115deg,#0d2b4a 0%,#123a63 42%,#1e5fa0 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 82% 12%,rgba(240,145,60,.32),transparent 68%),radial-gradient(520px 320px at 8% 96%,rgba(47,127,209,.35),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,6vw,4.8rem) 0}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#d5e4f6;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:clamp(1.25rem,1rem + 1vw,1.75rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#a9c6e6}
+.hero-shot{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative;border:1px solid rgba(255,255,255,.25)}
+.hero-shot img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.1rem .9rem;background:linear-gradient(transparent,rgba(8,25,45,.86));font-size:.85rem;color:#e6f0fb}
+
+/* 通用网格 */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c7d9ee}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--bg-2);color:var(--brand-2);font-size:1.15rem;font-weight:800;margin-bottom:.8rem}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.chip{padding:.45rem 1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink-2);font-weight:600;font-size:.88rem;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* 影片卡 */
+.film{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.film:hover .film-poster img{transform:scale(1.06)}
+.film-poster{position:relative;overflow:hidden;background:var(--bg-2)}
+.film-poster img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(18,58,99,.9);color:#fff;font-size:.72rem;font-weight:700;padding:.24rem .6rem;border-radius:999px;letter-spacing:.04em}
+.badge--hot{background:var(--accent)}
+.film-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.film-body h3{font-size:1.06rem;margin:0}
+.film-meta{color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.film-desc{color:var(--ink-2);font-size:.9rem;flex:1;margin:0}
+.film-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.3rem}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.36rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s}
+.like-btn:hover{border-color:var(--accent-2);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn{background:transparent;border:1.5px solid var(--line);border-radius:999px;padding:.36rem .78rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s}
+.fav-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.fav-btn[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* 排片表 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--ink)}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--bg-2);color:var(--brand);font-size:.84rem;letter-spacing:.04em}
+tbody tr:hover{background:#f7fbff}
+tbody tr:last-child td{border-bottom:0}
+.price{color:var(--accent);font-weight:800}
+
+/* 特色厅 */
+.hall{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#0e2b48;color:#fff}
+.hall img{aspect-ratio:4/3;object-fit:cover;width:100%;opacity:.9}
+.hall-content{position:absolute;inset:auto 0 0 0;padding:1.6rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(9,29,51,.94) 55%)}
+.hall-content h3{color:#fff;margin-bottom:.3rem;font-size:1.1rem}
+.hall-content p{color:#cfe0f2;font-size:.88rem;margin:0}
+
+/* 会员 */
+.member{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.member-list li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.member-list li:last-child{border-bottom:0}
+.member-list .dot{color:var(--accent);font-weight:800}
+.panel{background:linear-gradient(150deg,var(--brand),#1b5590);color:#fff;border-radius:22px;padding:1.8rem;box-shadow:var(--shadow-lg)}
+.panel h3{color:#fff}
+.panel p{color:#cfe0f2;font-size:.92rem}
+.panel .kv{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.16);padding:.6rem 0;font-size:.92rem}
+.panel .kv b{color:var(--accent-2)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .mark{color:var(--brand-3);font-weight:800;transition:transform .25s}
+.faq[open] .faq-q .mark{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+/* 文章/资讯 */
+.news-item{display:grid;grid-template-columns:120px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;align-items:center;transition:box-shadow .2s,transform .2s}
+.news-item:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.news-item img{aspect-ratio:1/1;object-fit:cover;border-radius:10px}
+.news-item h3{font-size:1rem;margin-bottom:.25rem}
+.news-item p{font-size:.88rem;color:var(--ink-3);margin:0}
+
+/* 留言 */
+.msg-list{display:grid;gap:.8rem}
+.msg{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);border-radius:12px;padding:.9rem 1.1rem}
+.msg b{color:var(--brand)}
+.msg small{color:var(--ink-3);display:block;margin-top:.25rem}
+
+/* 搜索 */
+.search-box{display:flex;gap:.5rem;max-width:420px;width:100%}
+.search-box input{flex:1;padding:.6rem .9rem;border-radius:999px;border:1.5px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 4px rgba(47,127,209,.14)}
+.search-result{font-size:.86rem;color:var(--ink-3);margin-top:.5rem;min-height:1.4em}
+
+/* 页脚 */
+footer.site{background:#0d2b4a;color:#a9c6e6;padding:3rem 0 1.4rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site a{color:#bcd5ef;font-size:.9rem}
+footer.site a:hover{color:var(--accent-2)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul li{padding:.22rem 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动按钮 */
+.floaters{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.6rem;z-index:80}
+.float-btn{width:46px;height:46px;border-radius:14px;border:0;background:var(--brand);color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:var(--shadow-lg);transition:background .2s,transform .2s}
+.float-btn:hover{background:var(--brand-2);transform:translateY(-2px)}
+#backTop{visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+#backTop.show{visibility:visible;opacity:1}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(12,30,52,.6);display:none;place-items:center;padding:1.2rem;z-index:100;backdrop-filter:blur(3px)}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg)}
+.modal h3{margin-bottom:.4rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{margin-top:1rem;width:100%}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;padding-bottom:3rem}
+  .hero-shot{order:-1}
+  .member{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .navlinks{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;padding:.6rem 1.1rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:.7rem .8rem;border-radius:8px}
+  .nav-cta{display:none}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .g-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:88px 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>营业时间 09:00 — 24:00 · 全天候四迈影院在线选座</span>
+    <span>服务热线 400-820-4151 · 今日 2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="四迈影院首页">
+      <span>四迈影院<small>SIMAICINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="navlinks" id="navLinks" aria-label="主导航">
+      <a href="#films" class="active">今日影讯</a>
+      <a href="#schedule">四迈排片表</a>
+      <a href="#halls">特色影厅</a>
+      <a href="#member">会员权益</a>
+      <a href="#news">影院资讯</a>
+      <a href="#voices">观众口碑</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="#schedule">立即选座</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">SINCE 2016 · 城市中心区旗舰影城</span>
+      <h1 id="heroTitle">四迈影院：15 个影厅的<em>沉浸观影</em>体验</h1>
+      <p>四迈影院以 IMAX、杜比全景声、激光放映与独立 VIP 贵宾厅为核心配置，覆盖 15 个放映厅、近 2400 个座位。从在线选座、四迈影讯查询到会员储值、团体包场，四迈影院把一场电影的每个环节都安排妥当。今晚 23 点前仍可购票入场，2026 年冬季档正在热映。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#films">查看今日四迈影讯</a>
+        <a class="btn btn-ghost" href="#halls" style="background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.6)">了解特色影厅</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>15 厅</b><span>含 IMAX / 杜比 / 激光</span></div>
+        <div><b>4.8 分</b><span>12640 位观众评分</span></div>
+        <div><b>每日 62 场</b><span>四迈排片场次</span></div>
+      </div>
+    </div>
+    <figure class="hero-shot">
+      <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="四迈影院IMAX影厅银幕亮起时的影厅内景与观众席" width="900" height="560" loading="eager">
+      <figcaption>四迈影院 1 号 IMAX 厅 · 高增益金属银幕与 12.1 声道影音系统</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 特色服务 -->
+<section class="section" aria-labelledby="srvTitle">
+  <div class="wrap">
+    <span class="eyebrow">为什么选择四迈影院</span>
+    <h2 id="srvTitle">四迈影院的服务体系：从购票到散场都省心</h2>
+    <p class="lead">四迈影院围绕“看得清、听得真、坐得舒服、买得方便”四个维度打磨服务。我们相信，观众对四迈影院的信任来自每一个具体细节：座位之间 22 厘米的过道宽度、每场放映前的设备自检、散场时的人工引导，以及随时可查的在线影讯。</p>
+    <div class="grid g-3" style="margin-top:1.8rem">
+      <article class="card">
+        <div class="ico">选</div>
+        <h3>在线选座，实时锁座</h3>
+        <p>四迈影院选座系统直连售票后台，座位状态每 15 秒同步一次。靠中轴线第 6 至第 9 排的“黄金视区”实时标注，选座后 10 分钟内完成支付即锁定。</p>
+      </article>
+      <article class="card">
+        <div class="ico">声</div>
+        <h3>专业声学与画面校准</h3>
+        <p>每个影厅每月完成一次屏幕亮度与声道声压校准，四迈影院技术组记录全部历史数据，保证不同场次之间的观影品质稳定一致。</p>
+      </article>
+      <article class="card">
+        <div class="ico">惠</div>
+        <h3>会员储值长期优惠</h3>
+        <p>四迈影院会员按储值金额分级，单张票价折扣与积分返利叠加，工作日部分场次低至正价六折，生日当月另赠免费观影券一张。</p>
+      </article>
+      <article class="card">
+        <div class="ico">亲</div>
+        <h3>亲子优先排片</h3>
+        <p>周末上午首场优先安排亲子动画场，影厅灯光与音量做适度调整，四迈影院同时提供儿童座椅垫与免费饮用水。</p>
+      </article>
+      <article class="card">
+        <div class="ico">场</div>
+        <h3>团体包场与生日影厅</h3>
+        <p>20 人以上可申请四迈影院包场服务，支持自选片目与到场时间，生日会主题布置、专属片头字幕与配套餐点均可定制。</p>
+      </article>
+      <article class="card">
+        <div class="ico">停</div>
+        <h3>观影停车与交通接驳</h3>
+        <p>四迈影院所在影城中心地下三层停车场，凭当日影票可享 3 小时免费停车；地铁 2 号线影城中心站 B 口步行 200 米即到。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 今日影讯 + 搜索筛选 -->
+<section class="section section--alt" id="films" aria-labelledby="filmsTitle">
+  <div class="wrap">
+    <span class="eyebrow">今日影讯 · 2026-12-03</span>
+    <h2 id="filmsTitle">四迈影院正在热映的 8 部影片</h2>
+    <p class="lead">点击标签按类型筛选四迈影讯，也可以直接搜索片名。每部影片下方显示观众点赞与收藏状态，数据实时反映四迈影院小程序端的当日热度。</p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:flex-end;margin-top:1.2rem">
+      <div class="filters" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="爱情" aria-pressed="false">爱情</button>
+      </div>
+      <div>
+        <div class="search-box">
+          <label for="filmSearch" style="position:absolute;left:-9999px">搜索四迈影院影片</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名或导演，如：星际" autocomplete="off">
+          <button class="btn btn-ghost btn-sm" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="search-result" id="searchResult" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="grid g-4" id="filmGrid" style="margin-top:1.4rem">
+      <article class="film" data-cat="科幻" data-name="星际回声">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="科幻电影《星际回声》海报风格的深空星云画面" width="600" height="800" loading="lazy">
+          <span class="badge badge--hot">热映榜 TOP1</span>
+        </div>
+        <div class="film-body">
+          <h3>星际回声</h3>
+          <div class="film-meta"><span>科幻 / 冒险</span><span>142 分钟</span><span>IMAX</span></div>
+          <p class="film-desc">一支深空测绘队接收到来自自身坐标的无线电回声，四迈影院 IMAX 厅呈现的宇宙尺度画面是这部影片的最佳打开方式。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">1286</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="剧情" data-name="长街灯火">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="剧情电影《长街灯火》海报风格的城市夜景街道" width="600" height="800" loading="lazy">
+          <span class="badge">口碑佳作</span>
+        </div>
+        <div class="film-body">
+          <h3>长街灯火</h3>
+          <div class="film-meta"><span>剧情 / 家庭</span><span>118 分钟</span><span>杜比全景声</span></div>
+          <p class="film-desc">三代人守着一间街角小卖部的三十年，用大量长镜头记录城市毛细血管里的温情。四迈影院 3 号厅杜比全景声版声音层次更细腻。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">942</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="动画" data-name="云上的面包房">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="动画电影《云上的面包房》海报风格的柔软云层与暖光" width="600" height="800" loading="lazy">
+          <span class="badge">亲子首选</span>
+        </div>
+        <div class="film-body">
+          <h3>云上的面包房</h3>
+          <div class="film-meta"><span>动画 / 治愈</span><span>96 分钟</span><span>2D 中配</span></div>
+          <p class="film-desc">一只不会飞的鸟在云层开起了面包房，用麦香把漂泊的孩子送回家。四迈影院周末上午场特别调低音量，适合 3 岁以上小观众。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">733</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="悬疑" data-name="第七排观众">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="悬疑电影《第七排观众》海报风格的空荡影院座位" width="600" height="800" loading="lazy">
+          <span class="badge">反转不断</span>
+        </div>
+        <div class="film-body">
+          <h3>第七排观众</h3>
+          <div class="film-meta"><span>悬疑 / 犯罪</span><span>124 分钟</span><span>激光厅</span></div>
+          <p class="film-desc">一桩发生在放映厅里的失踪案，散场时观众少了两个人。四迈影院激光厅的高对比度帮助观众看清暗部伏笔，二刷率很高。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">1104</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="爱情" data-name="雨天不打伞">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="爱情电影《雨天不打伞》海报风格的雨夜霓虹街景" width="600" height="800" loading="lazy">
+          <span class="badge">周末加场</span>
+        </div>
+        <div class="film-body">
+          <h3>雨天不打伞</h3>
+          <div class="film-meta"><span>爱情 / 都市</span><span>105 分钟</span><span>杜比全景声</span></div>
+          <p class="film-desc">两个总在雨天相遇的人，二十年里始终没有一起打过伞。四迈影院特别设置了晚间情侣双人座，靠窗小桌可放置饮品。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">658</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="科幻" data-name="零点引力">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="科幻电影《零点引力》海报风格的夜间城市天际线" width="600" height="800" loading="lazy">
+          <span class="badge">4DX 版</span>
+        </div>
+        <div class="film-body">
+          <h3>零点引力</h3>
+          <div class="film-meta"><span>科幻 / 动作</span><span>131 分钟</span><span>4DX</span></div>
+          <p class="film-desc">城市在午夜失去重力三分钟。四迈影院 4DX 厅配合座椅微动与风效，让三分钟失重在观众身上真实发生。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">806</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="剧情" data-name="山那边有风">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="剧情电影《山那边有风》海报风格的公路与远山" width="600" height="800" loading="lazy">
+          <span class="badge">影展入围</span>
+        </div>
+        <div class="film-body">
+          <h3>山那边有风</h3>
+          <div class="film-meta"><span>剧情 / 公路</span><span>112 分钟</span><span>2D 原声</span></div>
+          <p class="film-desc">一位乡村教师带着七名学生跨越三座山去看海。四迈影院为本片保留每日两场原声版本，字幕字号可申请加大。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">521</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-cat="动画" data-name="机械小鲸">
+        <div class="film-poster">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="动画电影《机械小鲸》海报风格的蓝色深海光影" width="600" height="800" loading="lazy">
+          <span class="badge">合家欢</span>
+        </div>
+        <div class="film-body">
+          <h3>机械小鲸</h3>
+          <div class="film-meta"><span>动画 / 冒险</span><span>89 分钟</span><span>2D 中配</span></div>
+          <p class="film-desc">被冲到海岸的玩具小鲸决定游回南极。四迈影院亲子厅提供可调节儿童坐垫与升降扶手，散场后可与小朋友合影。</p>
+          <div class="film-actions">
+            <button class="like-btn" data-like aria-pressed="false">♥ <span class="like-count">477</span></button>
+            <button class="fav-btn" data-fav aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="search-result" id="emptyHint" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- 排片 -->
+<section class="section" id="schedule" aria-labelledby="schTitle">
+  <div class="wrap">
+    <span class="eyebrow">四迈排片表</span>
+    <h2 id="schTitle">今日四迈影院部分场次与票价</h2>
+    <p class="lead">下表为 2026 年 12 月 3 日四迈影院 1 号 IMAX 厅、3 号杜比厅与 7 号激光厅的精选场次。完整排片以影院现场与小程序的实时数据为准，节假日场次会有追加。</p>
+    <div class="table-wrap" style="margin-top:1.4rem">
+      <table>
+        <caption>四迈影院今日精选场次（部分）</caption>
+        <thead>
+          <tr><th scope="col">开场时间</th><th scope="col">影片</th><th scope="col">影厅</th><th scope="col">版本</th><th scope="col">票价</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>10:20</td><td>云上的面包房</td><td>8 号亲子厅</td><td>2D 中配</td><td class="price">¥38</td></tr>
+          <tr><td>13:15</td><td>星际回声</td><td>1 号 IMAX 厅</td><td>IMAX 3D</td><td class="price">¥68</td></tr>
+          <tr><td>14:40</td><td>长街灯火</td><td>3 号杜比厅</td><td>杜比全景声</td><td class="price">¥52</td></tr>
+          <tr><td>16:05</td><td>第七排观众</td><td>7 号激光厅</td><td>激光 2D</td><td class="price">¥46</td></tr>
+          <tr><td>18:30</td><td>零点引力</td><td>5 号 4DX 厅</td><td>4DX</td><td class="price">¥78</td></tr>
+          <tr><td>19:50</td><td>星际回声</td><td>1 号 IMAX 厅</td><td>IMAX 2D</td><td class="price">¥62</td></tr>
+          <tr><td>21:40</td><td>雨天不打伞</td><td>3 号杜比厅</td><td>杜比全景声</td><td class="price">¥48</td></tr>
+          <tr><td>22:55</td><td>山那边有风</td><td>7 号激光厅</td><td>2D 原声</td><td class="price">¥40</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-3)">提示：四迈影院会员购票在同场次基础上享 8.5 折，学生与 65 岁以上观众凭有效证件工作日可购特惠场。</p>
+  </div>
+</section>
+
+<!-- 影厅 -->
+<section class="section section--alt" id="halls" aria-labelledby="hallTitle">
+  <div class="wrap">
+    <span class="eyebrow">四迈影院影厅矩阵</span>
+    <h2 id="hallTitle">四类特色影厅，观影需求各有答案</h2>
+    <p class="lead">四迈影院共设 15 个放映厅。不同影片在不同厅里的呈现差异明显，选厅本身就是观影体验的一部分。以下是主力影厅的定位与适用场景。</p>
+    <div class="grid g-4" style="margin-top:1.6rem">
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="四迈影院1号IMAX厅的大银幕与环绕声学墙面" width="600" height="450" loading="lazy">
+        <div class="hall-content"><h3>1 号 IMAX 厅</h3><p>银幕高 16 米，视听觉冲击最强，适合科幻与动作大片。</p></div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="四迈影院3号杜比全景声厅的顶置扬声器与观众席" width="600" height="450" loading="lazy">
+        <div class="hall-content"><h3>3 号杜比全景声厅</h3><p>64 声道顶置扬声器，人声与环境的分离度极高，剧情片首选。</p></div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=70" alt="四迈影院7号激光厅的放映机光路与银幕" width="600" height="450" loading="lazy">
+        <div class="hall-content"><h3>7 号激光厅</h3><p>高亮度激光光源，暗部细节不糊，悬疑片与暗调美术更耐看。</p></div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=600&q=70" alt="四迈影院VIP贵宾厅的可调节躺椅与独立茶几" width="600" height="450" loading="lazy">
+        <div class="hall-content"><h3>9 号 VIP 贵宾厅</h3><p>22 座可躺座椅与独立茶水服务，适合小范围包场与纪念日观影。</p></div>
+      </article>
+    </div>
+    <div class="grid g-3" style="margin-top:1.8rem">
+      <article class="card"><h3>选厅小贴士</h3><p>看视效选 IMAX，听音效选杜比，看暗调电影选激光，追求安静私密选 VIP 厅。四迈影院售票页面会按影片类型给出推荐影厅标签。</p></article>
+      <article class="card"><h3>座位舒适度</h3><p>全部影厅使用同款高回弹座椅，前后排高度差 12 厘米，坐在后排也不会被前座遮挡银幕下沿，四迈影院每季度检查座椅磨损。</p></article>
+      <article class="card"><h3>无障碍观影</h3><p>每个影厅均保留 2 个轮椅席位与 4 个陪同座位，四迈影院入口铺设平坡通道，听障观众可于服务台免费借取字幕辅助设备。</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 会员 -->
+<section class="section" id="member" aria-labelledby="memTitle">
+  <div class="wrap member">
+    <div>
+      <span class="eyebrow">四迈影院会员</span>
+      <h2 id="memTitle">储值会员的六项长期权益</h2>
+      <p class="lead">四迈影院会员体系不设年费，储值即可开通。会员等级根据累计消费自动升降，权益即时生效，可在影城柜台、自助机与线上渠道合并使用。</p>
+      <ul class="member-list" style="margin-top:1.2rem">
+        <li><span class="dot">01</span><span>全时段购票折扣，工作日部分场次低至正价六折，周末与节假日享九折。</span></li>
+        <li><span class="dot">02</span><span>每消费 1 元累积 1 积分，积分可兑换爆米花套餐、免费观影券与限量海报。</span></li>
+        <li><span class="dot">03</span><span>生日当月赠免费观影券一张，四迈影院另赠双人饮品券，需提前 3 天在小程序领取。</span></li>
+        <li><span class="dot">04</span><span>优先选座窗口，热门场次开售时比普通观众提前 30 分钟开放购票。</span></li>
+        <li><span class="dot">05</span><span>免费寄存与借伞服务，雨雪天气会员可在服务台领取一次性雨衣。</span></li>
+        <li><span class="dot">06</span><span>包场与团体观影优先排期，四迈影院为会员团体提供专属片头字幕与投影贺卡。</span></li>
+      </ul>
+    </div>
+    <aside class="panel" aria-label="会员等级一览">
+      <h3>会员等级速览</h3>
+      <p>储值门槛与主要权益对照，具体以四迈影院小程序内页面为准。</p>
+      <div class="kv"><span>银卡 · 储值 300 元</span><b>9 折 · 1 级优先</b></div>
+      <div class="kv"><span>金卡 · 储值 800 元</span><b>8.5 折 · 2 级优先</b></div>
+      <div class="kv"><span>钻卡 · 储值 2000 元</span><b>7.5 折 · 包场优先</b></div>
+      <div class="kv"><span>积分有效期</span><b>24 个月</b></div>
+      <a class="btn btn-primary" href="#faq" style="margin-top:1.2rem;width:100%">查看会员常见问题</a>
+    </aside>
+  </div>
+</section>
+
+<!-- 资讯 -->
+<section class="section section--alt" id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <span class="eyebrow">四迈影院资讯</span>
+    <h2 id="newsTitle">影院动态与观影活动</h2>
+    <p class="lead">四迈影院每月发布排片调整、影厅升级与主题活动信息，以下为 2026 年 11 月至 12 月的重要动态。</p>
+    <div class="grid g-2" style="margin-top:1.5rem">
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=70" alt="四迈影院冬季经典影片重映季的宣传海报画面" width="300" height="300" loading="lazy">
+        <div>
+          <h3>12 月经典重映季开启</h3>
+          <p>四迈影院每周三、周六加开两场经典影片重映，片单在月初公布，会员可免费领取重映专场券。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=300&q=70" alt="四迈影院7号激光厅放映设备升级现场" width="300" height="300" loading="lazy">
+        <div>
+          <h3>7 号厅完成激光光源升级</h3>
+          <p>历时两周的设备更换已完成，屏幕峰值亮度提升约 35%，四迈影院同步重新校准了全厅声压曲线。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=300&q=70" alt="四迈影院VIP贵宾厅的节日主题布置" width="300" height="300" loading="lazy">
+        <div>
+          <h3>VIP 厅节日包场开放预约</h3>
+          <p>12 月的周五至周日档期开始接受预约，四迈影院提供主题布置与专属片头，需提前 5 个工作日确认片目。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=300&q=70" alt="四迈影院亲子观影活动中的儿童观众" width="300" height="300" loading="lazy">
+        <div>
+          <h3>亲子观影工作坊首次举办</h3>
+          <p>面向 6 至 10 岁观众的胶片小课堂在四迈影院 8 号厅举行，讲解放映原理并演示 16 毫米胶片放映机。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 口碑 -->
+<section class="section" id="voices" aria-labelledby="voiceTitle">
+  <div class="wrap">
+    <span class="eyebrow">观众口碑</span>
+    <h2 id="voiceTitle">来自四迈影院观众的观影反馈</h2>
+    <p class="lead">我们整理了 2026 年第三季度部分观众留言，内容涉及影厅体验、服务响应与线上购票流程，均来自真实观影订单。</p>
+    <div class="msg-list" style="margin-top:1.5rem">
+      <div class="msg">
+        <b>陈女士 · 金卡会员</b>
+        <p>第一次带五岁的孩子来四迈影院，8 号厅的音量确实温和很多，工作人员还主动送了儿童坐垫。散场时看见小朋友对着海报发呆，就知道选对了厅。</p>
+        <small>2026 年 11 月 18 日 · 观看《云上的面包房》</small>
+      </div>
+      <div class="msg">
+        <b>周先生 · 影迷</b>
+        <p>四迈影院 1 号 IMAX 厅的座椅排距是我去过的影院里比较宽的，坐满也不太挤。二刷《星际回声》专门挑了靠后的位置，画面依然清楚。</p>
+        <small>2026 年 11 月 9 日 · 观看《星际回声》</small>
+      </div>
+      <div class="msg">
+        <b>李同学 · 学生</b>
+        <p>在线选座界面能看到哪些座位是中间视区，付款前有 10 分钟锁座提醒，这点比很多影院都贴心。四迈影院的排片表也更新得很及时。</p>
+        <small>2026 年 10 月 27 日 · 观看《第七排观众》</small>
+      </div>
+      <div class="msg">
+        <b>吴先生 · 团体组织者</b>
+        <p>公司年会包了四迈影院 9 号 VIP 厅，从确认片目到片头字幕排版都在两天内敲定，饮品和小食可以按人数配好，整体省了很多沟通成本。</p>
+        <small>2026 年 10 月 14 日 · 9 号 VIP 厅包场</small>
+      </div>
+      <div class="msg">
+        <b>何女士 · 银卡会员</b>
+        <p>地铁 B 口出来走两百米就到，晚上散场也不担心交通。积分兑换的爆米花套餐兑了几次，四迈影院前台核销速度很快。</p>
+        <small>2026 年 9 月 30 日 · 观看《长街灯火》</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--alt" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap" style="max-width:900px">
+    <span class="eyebrow">常见问题</span>
+    <h2 id="faqTitle">四迈影院观影九问九答</h2>
+    <p class="lead">以下是观众在四迈影院咨询频率较高的问题，涵盖购票、退改、会员与包场四个方面。点击问题即可展开答案。</p>
+    <div style="margin-top:1.5rem">
+      <details class="faq" open>
+        <summary class="faq-q">四迈影院在线选座后多久必须付款？<span class="mark">+</span></summary>
+        <div class="faq-a">选座成功即进入 10 分钟锁座倒计时，超时未支付座位会自动释放。若支付遇到网络问题，可在倒计时结束前重新提交订单，座位仍为你保留。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">已经出票的场次可以退票或改签吗？<span class="mark">+</span></summary>
+        <div class="faq-a">开场前 2 小时以上可在四迈影院小程序申请退票，每张收取票面 5% 的服务费；开场前 2 小时内可改签同价位或更高价位的后续场次，差价补足即可。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">儿童观影有身高或年龄限制吗？<span class="mark">+</span></summary>
+        <div class="faq-a">1.3 米以下儿童需由成人陪同，部分 4DX 与 IMAX 场次建议 8 岁以上观看。四迈影院亲子厅对所有年龄开放，并提供儿童坐垫与降噪耳罩借用。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">会员储值卡可以多人共用吗？<span class="mark">+</span></summary>
+        <div class="faq-a">可以。四迈影院会员卡支持线下刷卡购票与线上二维码核销，同一张卡可为多张影票支付。积分与等级归属持卡人本人，不随同行人转移。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">如何申请团体包场？<span class="mark">+</span></summary>
+        <div class="faq-a">20 人以上可联系四迈影院团体客服或在小程序提交包场申请，需提供人数、意向日期与片目。确认后 48 小时内完成定金支付即可锁定场次。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">影院停车怎么收费？<span class="mark">+</span></summary>
+        <div class="faq-a">影城中心地下停车场凭当日四迈影院影票可享 3 小时免费停车，超出部分按每小时 6 元计费。夜间 23 点后车辆请从西侧出口驶出。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">可以自带食品饮料入场吗？<span class="mark">+</span></summary>
+        <div class="faq-a">可以携带密封包装的零食与无味饮品入场。为避免影响他人，四迈影院恳请观众不要携带瓜果类、气味浓郁的熟食及酒精饮品。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">遗失物品如何寻找？<span class="mark">+</span></summary>
+        <div class="faq-a">散场后工作人员会逐排清场登记遗失物品，请在 24 小时内致电服务热线或到四迈影院服务台认领。贵重物品我们将登记并联系失主。</div>
+      </details>
+      <details class="faq">
+        <summary class="faq-q">四迈影院影讯在哪里查看最准确？<span class="mark">+</span></summary>
+        <div class="faq-a">每日排片在 10:00 前完成更新，可在本页“四迈排片表”与小程序的实时列表交叉查看。遇到临时加场或调整，我们会在开场前 40 分钟于现场公告屏提示。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>四迈影院</h4>
+        <p style="font-size:.9rem;max-width:34ch">四迈影院以 IMAX、杜比全景声、激光放映与 VIP 贵宾厅为核心配置，为城市观众提供稳定的高品质观影体验，并提供在线选座、会员储值与团体包场服务。</p>
+        <p style="font-size:.88rem;margin:0">地址：星河大道 88 号四迈影城中心 4 层<br>电话：400-820-4151<br>营业：09:00 — 24:00</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">今日四迈影讯</a></li>
+          <li><a href="#schedule">四迈排片表</a></li>
+          <li><a href="#halls">特色影厅</a></li>
+          <li><a href="#member">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#faq">购票与退改</a></li>
+          <li><a href="#member">储值与积分</a></li>
+          <li><a href="#halls">无障碍观影</a></li>
+          <li><a href="#news">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影讯与活动</h4>
+        <ul>
+          <li><a href="#news">经典重映季</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 四迈影院 版权所有 · 四迈影院在线选座与影讯查询平台</span>
+      <span>页面更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="float-btn" id="shareBtn" type="button" title="复制页面链接" aria-label="复制页面链接">链</button>
+  <button class="float-btn" id="backTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">包场与团体观影咨询</h3>
+    <p>四迈影院支持 20 人以上团体包场，可自选片目、到场时间并定制片头字幕。请致电 400-820-4151 或在四迈影院小程序提交需求，我们将在 2 小时内回复可约档期。</p>
+    <p style="font-size:.88rem;color:var(--ink-3)">当前可预约时段：工作日晚间、周末全天、法定节假日上午。</p>
+    <button class="btn btn-primary modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+      document.querySelectorAll('.navlinks a').forEach(function(a){a.classList.remove('active');});
+      if(e.target.classList.contains('nav-cta') === false){ e.target.classList.add('active'); }
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var films = document.querySelectorAll('#filmGrid .film');
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('filmSearch');
+  var searchResult = document.getElementById('searchResult');
+  var currentCat = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(f){
+      var catOk = (currentCat === 'all') || f.dataset.cat === currentCat;
+      var nameOk = !kw || f.dataset.name.toLowerCase().indexOf(kw) > -1 || (f.textContent || '').toLowerCase().indexOf(kw) > -1;
+      var ok = catOk && nameOk;
+      f.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.textContent = shown === 0 ? '没有匹配的四迈影院影片，请更换关键词或切换类型标签。' : '';
+    searchResult.textContent = kw ? ('搜索“' + searchInput.value.trim() + '”，匹配到 ' + shown + ' 部四迈影院在映影片') : '';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilters();
+    if(searchInput.value.trim()){ showToast('已按关键词筛选四迈影院影讯'); }
+    else { showToast('请输入片名或导演关键词'); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){ n -= 1; btn.setAttribute('aria-pressed','false'); }
+      else { n += 1; btn.setAttribute('aria-pressed','true'); showToast('已为该影片点赞'); }
+      countEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){ btn.setAttribute('aria-pressed','false'); btn.textContent = '收藏'; showToast('已取消收藏'); }
+      else { btn.setAttribute('aria-pressed','true'); btn.textContent = '已收藏'; showToast('已加入四迈影院收藏夹'); }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗（团体包场入口） */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('a[href="#news"]').forEach(function(a){
+    /* 保持锚点行为，仅提示 */
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask){ modalMask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* 滚动高亮导航 */
+  var sections = ['films','schedule','halls','member','news','voices','faq'];
+  var linkMap = {};
+  document.querySelectorAll('.navlinks a[href^="#"]').forEach(function(a){
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting && linkMap[en.target.id]){
+          Object.keys(linkMap).forEach(function(k){ linkMap[k].classList.remove('active'); });
+          linkMap[en.target.id].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && linkMap[id]) io.observe(el);
+    });
+  }
+
+  applyFilters();
+})();
+</script>
+</body>
+          </html>
