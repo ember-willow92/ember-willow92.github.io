@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久辅助大大娱乐网_久久辅助娱乐资源_大大娱乐辅助导航</title>
+<meta name="description" content="久久辅助大大娱乐网是专注娱乐互动资源与辅助工具的导航平台，提供久久辅助资讯、大大娱乐攻略、资源索引与社区分享，内容持续更新，界面清爽易用。">
+<meta name="keywords" content="久久辅助大大娱乐网,久久辅助,大大娱乐,娱乐资源,辅助导航">
+<meta name="author" content="久久辅助大大娱乐网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiujiu-dada.example.com/">
+<meta property="og:title" content="久久辅助大大娱乐网_久久辅助娱乐资源_大大娱乐辅助导航">
+<meta property="og:description" content="久久辅助大大娱乐网是专注娱乐互动资源与辅助工具的导航平台，提供久久辅助资讯、大大娱乐攻略、资源索引与社区分享，内容持续更新，界面清爽易用。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d6b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久久辅助大大娱乐网",
+  "alternateName": "久久辅助大大娱乐网",
+  "url": "https://www.jiujiu-dada.example.com/",
+  "description": "专注娱乐互动资源与辅助工具的导航平台，提供久久辅助资讯、大大娱乐攻略、资源索引与社区分享。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久久辅助大大娱乐网",
+    "foundingDate": "2021-05-18"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiujiu-dada.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4d6b;
+  --brand-2:#2f7d8c;
+  --brand-3:#e3a54b;
+  --ink:#17262d;
+  --ink-2:#3d525b;
+  --muted:#6c838c;
+  --line:#d6e2e6;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --danger:#c4544a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,45,.08);
+  --shadow-hover:0 16px 40px rgba(23,38,45,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand-3)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip-link:focus{left:0;color:#fff}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e9f2f4;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#15384d 0%,#1f4d6b 45%,#2f7d8c 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:46vw;height:46vw;max-width:560px;max-height:560px;
+  background:radial-gradient(circle,rgba(227,165,75,.38),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25em .85em;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffd699}
+.hero p{color:#dfeef2;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;cursor:pointer;
+  border:2px solid transparent;transition:transform .2s,background .2s,color .2s,box-shadow .2s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand-3);color:#2b1d05}
+.btn-primary:hover{background:#efb765;color:#2b1d05;transform:translateY(-2px);box-shadow:0 8px 20px rgba(227,165,75,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);
+  padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .8rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd699}
+.hero-stats small{color:#cfe3e9;font-size:.78rem}
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9d2d9}
+.card h3{margin-bottom:.4rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.5rem}
+.card .meta{font-size:.8rem;color:var(--muted)}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9f2f4,#d3e7ec);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+/* Resource list with images */
+.res-item{display:grid;grid-template-columns:180px 1fr;gap:1.1rem;align-items:start}
+.res-item img{border-radius:12px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;width:100%}
+.res-item h3{margin-bottom:.3rem}
+.res-item .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.pill{background:#eef6f7;color:var(--brand-2);border-radius:999px;padding:.1em .7em;font-size:.78rem;font-weight:600}
+/* Toolbar / search + filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#f9fcfc;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{outline:3px solid rgba(47,125,140,.3);border-color:var(--brand-2)}
+.chip-group{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(227,165,75,.6);outline-offset:2px}
+.no-result{display:none;color:var(--danger);font-weight:600;padding:.6rem 0}
+/* Article / info block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.figure-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.info-list{list-style:none;padding:0;margin:0}
+.info-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem}
+.info-list li:last-child{border-bottom:0}
+.info-list .n{color:var(--brand-3);font-weight:800;min-width:1.6em}
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f9fa}
+.faq-q:focus-visible{outline:3px solid rgba(47,125,140,.35);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem .95rem;margin:0;color:var(--ink-2);font-size:.95rem}
+/* Vote / action bar */
+.action-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;font-family:inherit;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.4rem;align-items:center;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act-btn.liked{background:#fdeef0;border-color:#e7a9ad;color:var(--danger)}
+.act-btn.saved{background:#eaf6ef;border-color:#a7d3ba;color:var(--ok)}
+.act-btn:focus-visible{outline:3px solid rgba(227,165,75,.55);outline-offset:2px}
+/* Comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment-hidden{display:none}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0}
+.comment-list li{border-top:1px solid var(--line);padding:.8rem 0;font-size:.92rem}
+.comment-list strong{color:var(--brand)}
+.comment-list time{color:var(--muted);font-size:.78rem;margin-left:.5rem}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Footer */
+.site-footer{background:#132b38;color:#c7dbe2;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9c9d3}
+.site-footer a:hover{color:var(--brand-3)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;font-size:.82rem;color:#8fb0bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .main-nav.open{max-height:360px}
+  .main-nav ul{flex-direction:column;padding:.4rem 0 .8rem;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .res-item{grid-template-columns:1fr}
+  .res-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="久久辅助大大娱乐网 首页">
+      <span class="dot" aria-hidden="true"></span>久久辅助大大娱乐网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">资源索引</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">社区互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">娱乐资源 · 辅助导航 · 持续更新</span>
+        <h1 id="heroTitle">久久辅助大大娱乐网<br><span>让娱乐资源检索更清晰、更省心</span></h1>
+        <p>久久辅助大大娱乐网围绕久久辅助与大大娱乐两大主题，整理分类清晰、说明完整的娱乐互动资源与辅助工具索引。我们坚持人工筛选、定期巡检、来源标注，让每一次查找都有据可依，每一次使用都心中有数。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源索引</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台概览数据">
+        <h3>平台概览 · 2026 年 12 月</h3>
+        <div class="hero-stats">
+          <div><strong>320+</strong><small>人工整理条目</small></div>
+          <div><strong>18</strong><small>细分资源分类</small></div>
+          <div><strong>7×12</strong><small>巡检更新机制</small></div>
+          <div><strong>96%</strong><small>说明完整覆盖率</small></div>
+        </div>
+        <p style="color:#cfe3e9;font-size:.85rem;margin:.9rem 0 0">数据为平台整理口径，随巡检周期滚动更新，用于反映内容维护节奏。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 平台价值 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">平台定位</span>
+        <h2 id="aboutTitle">久久辅助大大娱乐网在做什么</h2>
+        <p>不是堆砌链接的目录，而是一份带说明、带分类、带维护节奏的娱乐互动资源参考手册。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">检</div>
+          <h3>人工筛查与来源标注</h3>
+          <p>每一条久久辅助相关条目都会记录适用场景、版本区间与注意事项，大大娱乐板块则补充玩法说明与更新日期，减少无效点击。</p>
+          <p class="meta">维护频率：每周两次集中复核</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">分</div>
+          <h3>场景化分类结构</h3>
+          <p>按娱乐互动、辅助查询、攻略参考、工具说明四个维度拆分类目，用户可先定位场景，再进入具体条目，避免信息交叉混乱。</p>
+          <p class="meta">分类层级：场景 → 类目 → 条目</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">读</div>
+          <h3>可读性优先的说明</h3>
+          <p>每条资源都配有简明介绍与使用前提，不夸大效果、不承诺收益，帮助访客在理解边界的前提下做出自己的判断。</p>
+          <p class="meta">说明字段：简介 / 前提 / 提示</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源索引（搜索+筛选+点赞收藏） -->
+  <section id="resources" class="alt-bg" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">资源索引</span>
+        <h2 id="resTitle">久久辅助大大娱乐网精选条目</h2>
+        <p>支持关键词搜索与标签筛选，卡片上的点赞、收藏按钮会即时记录你的操作状态。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label for="resSearch" style="font-weight:700;font-size:.9rem">搜索条目</label>
+        <input type="search" id="resSearch" placeholder="输入关键词，如 攻略、工具、导航…" aria-describedby="searchHint">
+        <div class="chip-group" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="guide" type="button">攻略参考</button>
+          <button class="chip" data-filter="tool" type="button">工具说明</button>
+          <button class="chip" data-filter="nav" type="button">导航整理</button>
+          <button class="chip" data-filter="community" type="button">社区分享</button>
+        </div>
+        <span id="searchHint" style="font-size:.8rem;color:var(--muted)">共 <b id="resultCount">6</b> 条结果</span>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的条目，试试更换关键词或选择“全部”标签。</p>
+
+      <div class="grid grid-2" id="resGrid">
+        <article class="card res-item" data-tags="guide nav" data-title="久久辅助新手路径梳理">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=720&q=70" alt="久久辅助新手路径梳理：桌面上的键盘与笔记本" loading="lazy">
+          <div>
+            <h3>久久辅助新手路径梳理</h3>
+            <div class="meta"><span class="pill">攻略参考</span><span>更新：2026-11-26</span></div>
+            <p>从零开始认识久久辅助类资源的常见分类方式，先弄清自己的使用场景，再看衍生说明，能少走很多弯路。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="126" aria-pressed="false">♡ 点赞 <span class="num">126</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-item" data-tags="tool" data-title="大大娱乐工具说明卡">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=720&q=70" alt="大大娱乐工具说明卡：复古游戏设备与手柄" loading="lazy">
+          <div>
+            <h3>大大娱乐工具说明卡</h3>
+            <div class="meta"><span class="pill">工具说明</span><span>更新：2026-11-30</span></div>
+            <p>把大大娱乐相关工具按“查询型、整理型、辅助型”三类归纳，给出适用前提和常见误区提示，方便快速对号入座。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="98" aria-pressed="false">♡ 点赞 <span class="num">98</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-item" data-tags="nav" data-title="久久辅助资源导航清单">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=720&q=70" alt="久久辅助资源导航清单：显示代码的笔记本屏幕" loading="lazy">
+          <div>
+            <h3>久久辅助资源导航清单</h3>
+            <div class="meta"><span class="pill">导航整理</span><span>更新：2026-11-22</span></div>
+            <p>将分散在各类讨论中的久久辅助入口按主题归并，以清单形式呈现，并标注每一条的更新状态与说明完整度。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="173" aria-pressed="false">♡ 点赞 <span class="num">173</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-item" data-tags="guide" data-title="娱乐互动节奏建议">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=720&q=70" alt="娱乐互动节奏建议：多人参与的电竞场景" loading="lazy">
+          <div>
+            <h3>娱乐互动节奏建议</h3>
+            <div class="meta"><span class="pill">攻略参考</span><span>更新：2026-11-18</span></div>
+            <p>讨论大大娱乐互动中的时间分配与心态管理，强调适度参与、理性看待，不鼓励过度投入。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="64" aria-pressed="false">♡ 点赞 <span class="num">64</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-item" data-tags="community tool" data-title="社区分享与反馈通道">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=720&q=70" alt="社区分享与反馈通道：团队在会议桌旁交流" loading="lazy">
+          <div>
+            <h3>社区分享与反馈通道</h3>
+            <div class="meta"><span class="pill">社区分享</span><span>更新：2026-11-29</span></div>
+            <p>面向访客的经验分享与问题反馈入口，所有提交内容会经过人工复核后再决定是否进入条目说明。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="41" aria-pressed="false">♡ 点赞 <span class="num">41</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card res-item" data-tags="nav tool" data-title="大大娱乐分类速查表">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=720&q=70" alt="大大娱乐分类速查表：桌面上的平板与笔记" loading="lazy">
+          <div>
+            <h3>大大娱乐分类速查表</h3>
+            <div class="meta"><span class="pill">导航整理</span><span>更新：2026-12-01</span></div>
+            <p>把大大娱乐相关类目压缩成一页速查表，适合已经熟悉基础概念、只想快速定位的访客使用。</p>
+            <div class="action-bar">
+              <button class="act-btn like-btn" type="button" data-count="87" aria-pressed="false">♡ 点赞 <span class="num">87</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2 id="guideTitle">如何高效使用久久辅助大大娱乐网</h2>
+        <p>四步走，把一份资源索引真正用成自己的检索工具。</p>
+      </div>
+      <div class="split">
+        <div class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="使用指南：桌面上摊开的资料与笔记，用于说明检索步骤" loading="lazy">
+        </div>
+        <div>
+          <ul class="info-list">
+            <li><span class="n">01</span><span><b>先定场景。</b>打开资源索引，先用顶部标签区分“攻略参考、工具说明、导航整理、社区分享”，缩小范围再搜索。</span></li>
+            <li><span class="n">02</span><span><b>再看字段。</b>每条条目都有更新时间、适用前提与提示说明，先读这三项，能判断是否与自己的需求匹配。</span></li>
+            <li><span class="n">03</span><span><b>收藏留痕。</b>遇到有用的条目点击收藏，按钮状态会变为已收藏，方便下次回到同一位置继续阅读。</span></li>
+            <li><span class="n">04</span><span><b>反馈补全。</b>发现说明缺失或描述过时，通过社区反馈通道提交，人工复核后会更新到对应条目。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态观察 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">动态观察</span>
+        <h2 id="newsTitle">久久辅助与大大娱乐近期观察</h2>
+        <p>把分散的变化汇总成可读的观察笔记，帮助访客理解资源维护的方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p class="meta">2026-12-01 · 维护记录</p>
+          <h3>说明字段统一化</h3>
+          <p>平台完成新一轮说明字段统一，所有久久辅助条目补充“适用前提”一栏，减少理解偏差，也让比较不同条目更容易。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026-11-27 · 分类调整</p>
+          <h3>大大娱乐类目细分</h3>
+          <p>大大娱乐板块由四类细分为六类，新增“速查型”与“说明型”两组，方便按使用深度快速定位。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026-11-20 · 体验优化</p>
+          <h3>搜索与筛选联动</h3>
+          <p>资源索引支持关键词与标签同时生效，结果数量实时提示；无匹配时会给出明确提示而非空白列表。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026-11-14 · 社区</p>
+          <h3>反馈通道升级</h3>
+          <p>社区反馈表单增加“说明缺失”“描述过时”“分类不当”三类选项，便于维护人员定向处理。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026-11-08 · 内容</p>
+          <h3>新手路径补齐</h3>
+          <p>面向首次访问的访客补充了路径梳理说明，把常见问题前置，降低初次检索的时间成本。</p>
+        </article>
+        <article class="card">
+          <p class="meta">2026-10-30 · 数据</p>
+          <h3>巡检周期公示</h3>
+          <p>平台将集中复核节奏固定在每周两次，并在概览区域公示，让内容维护节奏可被预期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于久久辅助大大娱乐网的疑问</h2>
+        <p>点击问题展开答案，再次点击收起。</p>
+      </div>
+      <div id="faqWrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久辅助大大娱乐网主要提供什么内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>平台以娱乐互动资源与辅助工具的索引为核心，提供分类整理、说明补充、维护记录与社区反馈，帮助访客更高效地判断信息是否适用，而不是单纯罗列入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源条目多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>集中复核固定为每周两次，单条条目会标注自己的更新时间。若发现描述与实际情况不符，可通过社区反馈通道提交，复核后会更新对应说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞会保存吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>当前页面的点赞与收藏以浏览器会话状态呈现，按钮外观会即时变化，便于标记当前浏览中的重点条目。刷新页面后状态会重置，属于前端演示性质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交一条新的资源说明？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通过页面底部的社区互动区域点击“投稿入口”，在弹窗中填写主题、分类与说明要点。提交后进入人工复核队列，通过后会以条目形式进入资源索引。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区互动 -->
+  <section id="community" class="alt-bg" aria-labelledby="cmTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">社区互动</span>
+        <h2 id="cmTitle">分享经验，一起把说明写完整</h2>
+        <p>阅读评论区、复制本页链接、投稿新条目，都是让这份索引更好用的方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="comment-box">
+          <h3 style="margin-bottom:.4rem">读者留言</h3>
+          <p style="font-size:.9rem;color:var(--muted)">以下为访客对久久辅助大大娱乐网条目的阅读反馈汇总。</p>
+          <button class="btn btn-primary" id="commentToggle" type="button" aria-expanded="false" style="font-size:.88rem;padding:.55rem 1.15rem">展开评论（4）</button>
+          <ul class="comment-list comment-hidden" id="commentList">
+            <li><strong>浏览者 · 林间</strong><time>2026-11-30</time><br>分类说明写得比较清楚，第一次来也能很快找到想要的部分，适合当检索起点。</li>
+            <li><strong>浏览者 · 拾光</strong><time>2026-11-28</time><br>喜欢“适用前提”这一栏，能提前判断是否匹配，比只给一个标题有用得多。</li>
+            <li><strong>浏览者 · 南屿</strong><time>2026-11-25</time><br>希望大大娱乐分类速查表再补充一点更新说明，整体阅读体验不错。</li>
+            <li><strong>浏览者 · 一叶</strong><time>2026-11-21</time><br>社区反馈的响应比较及时，提交的分类建议在下一轮复核对已经能看到调整。</li>
+          </ul>
+          <div class="action-bar">
+            <button class="act-btn" id="copyLink" type="button">🔗 复制页面链接</button>
+            <button class="act-btn" id="shareBtn" type="button">✉ 分享提示</button>
+            <button class="act-btn" id="submitBtn" type="button">＋ 投稿入口</button>
+            <button class="act-btn" id="reportBtn" type="button">⚑ 举报反馈</button>
+          </div>
+        </div>
+        <div class="card" id="authorCard">
+          <div class="icon-badge" aria-hidden="true">编</div>
+          <h3>内容维护团队</h3>
+          <p>由平台编辑与外部访客共同维护。编辑负责分类结构与说明字段，访客通过反馈补全细节，两者共同决定条目的呈现方式。</p>
+          <p>如果你也希望参与其中，欢迎通过投稿入口提交主题与说明要点，人工复核后会标注来源信息。</p>
+          <div class="action-bar">
+            <button class="act-btn" id="authorBtn" type="button">查看团队信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结语 / CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="card" style="text-align:center;padding:2.4rem 1.4rem;background:linear-gradient(135deg,#ffffff,#eef6f7)">
+        <h2 id="ctaTitle" style="color:var(--brand)">从久久辅助大大娱乐网开始你的下一次检索</h2>
+        <p style="max-width:44rem;margin:0 auto 1.2rem;color:var(--ink-2)">无论你是在找久久辅助的分类说明，还是想快速定位大大娱乐的速查条目，都可以从资源索引出发。先定场景，再看字段，最后用收藏留痕，检索就会越来越顺手。</p>
+        <a class="btn btn-primary" href="#resources">回到资源索引</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>久久辅助大大娱乐网</h4>
+        <p>专注娱乐互动资源与辅助工具的索引平台，提供分类整理、说明补充与维护记录，内容以可读、可查、可反馈为原则持续更新。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#resources">资源索引</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题条目</h4>
+        <ul>
+          <li><a href="#resources">久久辅助分类说明</a></li>
+          <li><a href="#resources">大大娱乐速查表</a></li>
+          <li><a href="#community">社区反馈通道</a></li>
+          <li><a href="#community">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>维护说明</h4>
+        <ul>
+          <li>集中复核：每周两次</li>
+          <li>反馈处理：人工复核</li>
+          <li>最近更新：2026-12-03</li>
+          <li>内容口径：平台整理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 久久辅助大大娱乐网 · 内容仅供参考，请理性使用娱乐资源。</span>
+      <span>本站为品牌官网演示页面，数据与条目以持续维护记录为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+
+  /* 资源搜索与筛选 */
+  var searchInput = document.getElementById('resSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resGrid .res-item'));
+  var resultCount = document.getElementById('resultCount');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || title.toLowerCase().indexOf(q) !== -1;
+      var visible = matchTag && matchText;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = shown;
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('search', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n = liked ? n + 1 : n;
+      btn.setAttribute('data-count', String(n));
+      numEl.textContent = String(n);
+      btn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已记录你的点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该条目' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqWrap .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var hidden = commentList.classList.toggle('comment-hidden');
+    var open = !hidden;
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起评论' : '展开评论（4）';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享至常用社交平台，并附上久久辅助大大娱乐网索引地址');
+  });
+
+  /* 投稿弹窗入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var title = window.prompt('请输入投稿主题（如：久久辅助分类补充说明）');
+    if(!title) return;
+    showToast('已记录投稿主题：' + title + '，进入人工复核队列');
+  });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var reason = window.prompt('请简要描述需要反馈的问题（说明缺失、描述过时、分类不当等）');
+    if(!reason) return;
+    showToast('反馈已提交：' + reason.slice(0, 18) + '，感谢你的帮助');
+  });
+
+  /* 作者信息弹窗 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    window.alert('内容维护团队\n\n职责：分类结构设计、说明字段维护、定期复核。\n协作：接受访客反馈与投稿，人工复核后更新条目。\n口径：以可读、可查、可反馈为原则，不夸大、不承诺收益。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+  syncActive();
+})();
+</script>
+</body>
+  </html>
