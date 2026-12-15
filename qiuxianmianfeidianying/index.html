@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋霰免费电影_在线观影指南_高清片库推荐</title>
+<meta name="description" content="秋霰免费电影是一个面向影迷的观影指南站点，整理秋霰免费电影片库、类型筛选与高清观影入口，帮助你快速找到想看的影片。">
+<meta name="keywords" content="秋霰免费电影,在线观影,高清片库,免费看电影">
+<meta property="og:title" content="秋霰免费电影_在线观影指南_高清片库推荐">
+<meta property="og:description" content="秋霰免费电影片库、类型筛选与观影指南，轻量了解影片看点与适合观看的时间。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4a8a;
+  --brand-2:#6d7fc4;
+  --accent:#e0a24c;
+  --ink:#1f2433;
+  --muted:#5d6577;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --line:#dfe3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent))}
+.menu{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.menu a{padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--muted);transition:.22s}
+.menu a:hover,.menu a:focus-visible{color:var(--brand);background:#e9ecf9}
+.menu a.active{color:#fff;background:var(--brand)}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#2f3a72 0%,#3b4a8a 45%,#6d7fc4 100%);color:#fff}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 10%,rgba(224,162,76,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;padding:4.2rem 0 3.6rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero p.lead{margin:0 0 1.5rem;color:#e3e7ff;font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#231a08}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,162,76,.4)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.86rem;color:#dbe1ff;margin-top:.6rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd79a}
+.hero-stats span{font-size:.84rem;color:#c9d1ff}
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;letter-spacing:.01em}
+.sec-head h2::before{
+  content:"";display:inline-block;width:.4rem;height:1.05rem;border-radius:4px;
+  background:linear-gradient(var(--brand-2),var(--accent));margin-right:.55rem;vertical-align:-2px;
+}
+.sec-head p{margin:0;color:var(--muted);max-width:44rem}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a90a6}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1.2rem}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,36,51,.72);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 .4rem;font-size:1.05rem}
+.card p{margin:0 0 .9rem;color:var(--muted);font-size:.92rem;flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted);gap:.5rem}
+.card .acts{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfcff;border-radius:999px;padding:.28rem .62rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.28rem;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fff2e0;border-color:#e0a24c;color:#8a5a12}
+.icon-btn.saved{background:#e9ecf9;border-color:var(--brand-2);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+/* feature band */
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.band img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.band h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .8rem}
+.band p{color:var(--muted);margin:0 0 .9rem}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem}
+.list li::before{
+  content:"";flex:0 0 auto;width:.5rem;height:.5rem;margin-top:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+/* faq */
+.faq{display:grid;gap:.7rem}
+details.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem}
+details.q summary{cursor:pointer;font-weight:600;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";color:var(--brand-2);font-weight:700}
+details.q[open] summary::after{content:"–"}
+details.q p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+/* newsletter */
+.cta{
+  background:linear-gradient(120deg,#38447f,#5b6cb6);color:#fff;border-radius:var(--radius);
+  padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta p{margin:0;color:#dfe4ff;font-size:.95rem}
+.cta form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta input{flex:1 1 180px;padding:.7rem .9rem;border-radius:12px;border:0;font-size:.95rem}
+.cta .msg{font-size:.85rem;color:#ffd79a;margin-top:.5rem;min-height:1.2rem}
+/* footer */
+footer.site{background:#1f2433;color:#c3c9dc;padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a:hover{color:#ffd79a}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2433;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:70;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 8px 20px rgba(59,74,138,.4);
+}
+.top.show{opacity:1;pointer-events:auto}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,38,.6);display:none;align-items:center;justify-content:center;
+  z-index:90;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+.modal-close{
+  border:0;background:#e9ecf9;color:var(--brand);border-radius:999px;padding:.5rem 1.2rem;
+  cursor:pointer;font-size:.9rem;
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.65rem .8rem}
+  section{padding:2.6rem 0}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="秋霰免费电影 首页"><span class="dot"></span>秋霰免费电影</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#steps">使用方式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>秋霰免费电影：把想看的影片，<em>整理成一张清晰的片单</em></h1>
+        <p class="lead">秋霰免费电影面向日常观影人群，用类型、年份、时长与看点说明，把海量片目梳理成可快速检索的片库。这里不做冗长介绍，只讲清楚每部影片适合谁、适合什么时候看，以及在哪里更容易找到它。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看片库样本</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3200+</b><span>已整理片目</span></div>
+          <div><b>18类</b><span>题材标签</span></div>
+          <div><b>每周</b><span>片单更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="秋霰免费电影片库页面中的影院座椅与放映光束" loading="lazy">
+        <figcaption class="cap">深夜场、周末场与通勤碎片时间，都能在片库里找到合适的影片。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>秋霰免费电影片库精选</h2>
+        <p>按题材与时长筛选，用关键词搜索片名或看点。以下为片库中的代表条目，覆盖剧情、悬疑、纪录、动画、公路、科幻等方向，帮助你判断今晚该看哪一部。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <label for="search" class="skip">搜索片目</label>
+          <input id="search" type="search" placeholder="输入片名或关键词，如 悬疑、纪录片、治愈">
+        </div>
+        <div class="tags" id="tags">
+          <button class="tag on" data-tag="全部">全部</button>
+          <button class="tag" data-tag="剧情">剧情</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="纪录">纪录</button>
+          <button class="tag" data-tag="动画">动画</button>
+          <button class="tag" data-tag="科幻">科幻</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">当前显示 6 部影片，共 3200+ 条整理记录。</p>
+
+      <div class="grid" id="grid">
+        <article class="card" data-tag="剧情" data-text="长夜与白帆 剧情 治愈 海边 亲情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影剧情片长夜与白帆中的海边清晨画面" loading="lazy">
+            <span class="badge">剧情 · 112分钟</span>
+          </div>
+          <div class="body">
+            <h3>《长夜与白帆》</h3>
+            <p>一段关于父子与渔船的故事，节奏缓慢但情绪扎实。适合周五晚上安静地看完整。</p>
+            <div class="meta">
+              <span>2019 · 治愈向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="128">♥ 128</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-text="第七码头 悬疑 推理 雨夜 反转">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影悬疑片第七码头的雨夜码头与灯光" loading="lazy">
+            <span class="badge">悬疑 · 98分钟</span>
+          </div>
+          <div class="body">
+            <h3>《第七码头》</h3>
+            <p>雨夜、旧仓库与一份迟到的证词。信息量密集，建议二刷关注细节铺垫。</p>
+            <div class="meta">
+              <span>2021 · 推理向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="204">♥ 204</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-text="山脊线以东 纪录 自然 徒步 摄影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影纪录片山脊线以东中的高山徒步路线" loading="lazy">
+            <span class="badge">纪录 · 86分钟</span>
+          </div>
+          <div class="body">
+            <h3>《山脊线以东》</h3>
+            <p>四季跟拍一支徒步小队，画面干净，解说克制。适合一边整理房间一边看。</p>
+            <div class="meta">
+              <span>2020 · 自然向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="76">♥ 76</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-text="纸月亮邮局 动画 童话 成长 手绘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影动画片纸月亮邮局中的手绘月亮与信件" loading="lazy">
+            <span class="badge">动画 · 74分钟</span>
+          </div>
+          <div class="body">
+            <h3>《纸月亮邮局》</h3>
+            <p>手绘质感强烈，用一封寄不到的信讲成长。亲子观看或独自放松都合适。</p>
+            <div class="meta">
+              <span>2022 · 童话向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="151">♥ 151</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-text="静默轨道 科幻 太空 伦理 孤独">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影科幻片静默轨道的太空舱与地球弧线" loading="lazy">
+            <span class="badge">科幻 · 126分钟</span>
+          </div>
+          <div class="body">
+            <h3>《静默轨道》</h3>
+            <p>低预算但概念扎实，讨论孤独与选择的边界。适合喜欢慢节奏科幻的观众。</p>
+            <div class="meta">
+              <span>2023 · 思辨向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="93">♥ 93</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-text="午后第三次铃 剧情 公路 友情 小镇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="秋霰免费电影剧情片午后第三次铃中的小镇公路远景" loading="lazy">
+            <span class="badge">剧情 · 103分钟</span>
+          </div>
+          <div class="body">
+            <h3>《午后第三次铃》</h3>
+            <p>小镇公路片，两位旧友重走一条老路线。对白自然，看完想去远方。</p>
+            <div class="meta">
+              <span>2018 · 公路向</span>
+              <span class="acts">
+                <button class="icon-btn like" data-count="64">♥ 64</button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="empty" hidden>没有找到匹配的影片，换一个关键词或选择“全部”试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <section id="guide">
+      <div class="wrap band-grid">
+        <div>
+          <h2>怎样用秋霰免费电影选到“今晚能看完”的片子</h2>
+          <p>很多人并不是缺片源，而是缺一个决定。秋霰免费电影把选片拆成三个问题：今晚有多少时间、想看什么情绪、能接受多大信息量。按这三步过滤，通常两分钟内就能定下来。</p>
+          <ul class="list">
+            <li>先看时长：60～90分钟适合工作日晚上，110分钟以上留给休息日。</li>
+            <li>再看情绪：想放松选治愈与动画，想动脑选悬疑与思辨科幻。</li>
+            <li>最后看信息量：疲惫时避免多线叙事，选对白自然、场景单一的影片。</li>
+            <li>留意标签：秋霰免费电影的标签会标注“反转”“慢节奏”“亲子”等适用场景。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1485095329183-d0797cdc5676?auto=format&fit=crop&w=900&q=70" alt="秋霰免费电影观影指南配图：夜间客厅里的屏幕微光" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>近期片单与观影资讯</h2>
+        <p>片库每周补充条目，同时跟踪值得关注的放映动向与修复版本消息。以下为近期整理的内容，供你安排本周的观看顺序。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="body">
+            <span class="badge" style="position:static;align-self:flex-start;margin-bottom:.6rem">本周片单</span>
+            <h3>“雨夜三连看”专题</h3>
+            <p>把《第七码头》与两部同类型雨夜悬疑放在一起，按节奏由慢到快排序，适合周末一晚看完，注意中间留出休息时间。</p>
+            <div class="meta"><span>2026-12-01</span><span>片单</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="badge" style="position:static;align-self:flex-start;margin-bottom:.6rem">修复消息</span>
+            <h3>经典胶片获得4K修复</h3>
+            <p>一批上世纪八十年代作品完成胶片扫描与色彩校正，暗部细节明显提升，片库条目已同步更新画质说明与观看建议。</p>
+            <div class="meta"><span>2026-11-27</span><span>资讯</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="badge" style="position:static;align-self:flex-start;margin-bottom:.6rem">新片入库</span>
+            <h3>纪录片单元新增十二部</h3>
+            <p>新增条目以自然、手艺与城市生活为主，平均时长75分钟，适合碎片时间观看，已按地域与主题重新归类。</p>
+            <div class="meta"><span>2026-11-20</span><span>更新</span></div>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" style="background:#e9ecf9;color:var(--brand);border-color:var(--line)">分享给朋友</button>
+        <button class="btn btn-ghost" id="authorBtn" style="background:#fff;color:var(--brand);border-color:var(--line)">查看编辑团队</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四步建立你的个人观影节奏</h2>
+        <p>把观影变成一件不必纠结的事：记录、筛选、收藏、复盘。秋霰免费电影的片库结构也围绕这四步设计。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <h3>记录想看的</h3>
+          <p>看到感兴趣的片名先记下来，不必当场决定。片库支持按标签回看这些条目。</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>按时间筛选</h3>
+          <p>根据当晚可用时间过滤时长区间，避免看了一半被迫中断的糟糕体验。</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>收藏合适条目</h3>
+          <p>把确定要看的影片加入收藏，形成自己的小清单，周末一次清空。</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <h3>简短复盘</h3>
+          <p>看完记一句话：喜欢哪一场、哪句台词。下次选片会更有方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>秋霰免费电影的片库分类逻辑</h2>
+        <p>片库并非简单按年份罗列，而是把“观看场景”作为第一层分类，把“题材”作为第二层，这样检索结果更贴近真实需求。</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="body">
+          <h3>通勤与碎片时段</h3>
+          <p>时长在60分钟以内，叙事清晰、单线推进，适合在路途或午休时看完一段。纪录片与短片单元集中在此。</p>
+          <div class="meta"><span>约 640 部</span><span>短时长</span></div>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>夜间沉浸时段</h3>
+          <p>时长90分钟以上，氛围感强，适合关灯后连续观看。悬疑与科幻是其中的主力标签。</p>
+          <div class="meta"><span>约 1180 部</span><span>长时长</span></div>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>家庭共同时段</h3>
+          <p>内容稳妥、语言干净，适合与家人一起观看。动画与治愈剧情在此单元占多数。</p>
+          <div class="meta"><span>约 520 部</span><span>亲子</span></div>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>主题回看时段</h3>
+          <p>按导演、系列或修复版本聚合，用于系统性回看。条目说明中会标注画面与音轨的版本信息。</p>
+          <div class="meta"><span>约 460 部</span><span>专题</span></div>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>外语片与字幕提示</h3>
+          <p>提供语言、字幕语言与对白密度说明，便于选择；对白密集的影片会标注“需专注观看”。</p>
+          <div class="meta"><span>约 300 部</span><span>语言</span></div>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>评分与口碑说明</h3>
+          <p>每条目的评分都附来源与样本量，避免单一分数误导；低分但题材契合的影片同样会保留并说明原因。</p>
+          <div class="meta"><span>全站</span><span>口碑</span></div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>编辑团队与内容说明</h2>
+        <p>片库内容由三人编辑小组维护，分别负责题材梳理、版本核对与标签校准。每条目上线前会经过一次交叉复核。</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="body">
+          <h3>题材编辑 · 林陌</h3>
+          <p>负责分类与标签体系，长期整理悬疑与纪录片单元。关注叙事结构与观看节奏的匹配。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>版本编辑 · 周行之</h3>
+          <p>核对画质、时长与字幕信息，跟踪修复与重制版本的变化，确保条目描述与当前版本一致。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <h3>口碑编辑 · 沈一苇</h3>
+          <p>整理观众反馈与评分样本，撰写片目看点说明，尽量用具体场景描述替代空洞的形容词。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于片库检索、标签含义与内容更新频率的常见疑问，整理如下。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>秋霰免费电影的标签是怎么定的？</summary>
+          <p>标签分两层：一层是题材（剧情、悬疑、纪录、动画、科幻等），一层是观看场景（治愈、慢节奏、反转、亲子等）。场景标签依据影片节奏、对白密度与情绪走向判断，同一条目可以同时拥有多个标签。</p>
+        </details>
+        <details class="q">
+          <summary>片库多久更新一次？</summary>
+          <p>常规条目每周补充一次，重大修复版本或专题片单会在确认后单独发布说明。更新记录会标注日期，便于判断信息时效。</p>
+        </details>
+        <details class="q">
+          <summary>为什么有的影片评分不高却被推荐？</summary>
+          <p>评分反映整体样本，而推荐关注的是“是否适合当下场景”。一部评分中等的作品，如果恰好符合你的时间与情绪需求，可能是更合适的选择，条目说明会写清推荐理由。</p>
+        </details>
+        <details class="q">
+          <summary>可以提交想看但片库中没有的影片吗？</summary>
+          <p>可以。将片名、年份与类型整理后提交，编辑会在核对版本信息后安排进入待整理池，按题材优先级逐步补充。</p>
+        </details>
+        <details class="q">
+          <summary>移动端浏览会有体验差异吗？</summary>
+          <p>页面采用响应式布局，窄屏下导航折叠为菜单按钮，片库卡片改为单列排列，图片按容器比例缩放，保证文字可读与按钮可点。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅每周片单</h2>
+          <p>每周一发送一封简短信件，包含三条新入库片目与一个主题片单。只做整理与提示，不发送无关内容。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="email" class="skip">邮箱</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <div class="msg" id="subMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>秋霰免费电影</h3>
+        <p style="font-size:.9rem;margin:0">秋霰免费电影是一个以整理与说明为核心的观影指南站点，专注于秋霰免费电影片库的检索、筛选与看点描述，帮助影迷降低选片成本。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#steps">使用方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#library">剧情片整理</a></li>
+          <li><a href="#library">悬疑片整理</a></li>
+          <li><a href="#library">纪录片整理</a></li>
+          <li><a href="#library">经典修复说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 秋霰免费电影 · 内容仅供观影参考</span>
+      <span>站点内容持续更新 · 最后整理 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top" id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">编辑团队</h3>
+    <p>林陌、周行之、沈一苇三人小组负责秋霰免费电影的片库整理。日常工作是核对版本信息、校准标签与撰写看点说明。如果发现条目描述与实际情况不符，欢迎通过订阅邮件回复我们反馈。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      menu.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('hint');
+  var empty = document.getElementById('empty');
+  var search = document.getElementById('search');
+  var tags = document.getElementById('tags');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var tag = c.getAttribute('data-tag') || '';
+      var text = (c.getAttribute('data-text') || '') + ' ' + c.textContent;
+      var tagOk = currentTag === '全部' || tag === currentTag;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible !== 0;
+    hint.textContent = '当前显示 ' + visible + ' 部影片，共 3200+ 条整理记录。';
+    if(visible === 0){ showToast('没有匹配结果，试试其他关键词'); }
+  }
+
+  search.addEventListener('input', applyFilter);
+
+  tags.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tags.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('on'); });
+    btn.classList.add('on');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = parseInt(like.getAttribute('data-count'), 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        n = n - 1;
+        like.textContent = '♥ ' + n;
+      } else {
+        like.classList.add('liked');
+        n = n + 1;
+        like.textContent = '♥ ' + n;
+        showToast('已标记喜欢');
+      }
+      like.setAttribute('data-count', n);
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    }
+  });
+
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给同好，对方即可打开片库片单');
+  });
+
+  var modal = document.getElementById('modal');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) modal.classList.remove('show');
+  });
+
+  var form = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email || email.indexOf('@') < 1 || email.indexOf('.') < 0){
+      subMsg.textContent = '请填写有效的邮箱地址';
+      return;
+    }
+    subMsg.textContent = '订阅成功，每周一片单将发送到 ' + email;
+    form.reset();
+  });
+
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "秋霰免费电影",
+      "url": "https://example.com/",
+      "description": "秋霰免费电影是一个面向影迷的观影指南站点，整理片库、类型筛选与高清观影入口。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "秋霰免费电影",
+      "description": "秋霰免费电影片库与观影指南品牌，提供片目整理、类型标签与观看场景说明。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "秋霰免费电影的标签是怎么定的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标签分题材层与观看场景层，依据影片节奏、对白密度与情绪走向判断，同一条目可拥有多个标签。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "片库多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常规条目每周补充一次，重大修复版本或专题片单确认后单独发布说明。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
