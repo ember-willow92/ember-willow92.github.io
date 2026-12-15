@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑蚂蚁电视影院_黑蚂蚁电视影院在线影视指南_高清家庭影院体验</title>
+<meta name="description" content="黑蚂蚁电视影院是一家专注家庭大屏观影的影视平台，提供高清影视内容、智能推荐与安静舒适的客厅观影体验，覆盖电影、剧集与纪录片。">
+<meta name="keywords" content="黑蚂蚁电视影院,在线影视,家庭影院,高清电影,智能推荐">
+<link rel="canonical" href="https://www.heimayi-tv.com/">
+<meta property="og:title" content="黑蚂蚁电视影院_黑蚂蚁电视影院在线影视指南_高清家庭影院体验">
+<meta property="og:description" content="黑蚂蚁电视影院专注家庭大屏观影，高清影视内容与智能推荐，让客厅成为舒适的私人影院。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f4bd6;
+  --brand-dark:#1d2f8f;
+  --accent:#e8a13c;
+  --ink:#1b2136;
+  --ink-soft:#464f6b;
+  --line:#dfe3f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --ok:#1f9c74;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(31,45,110,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.4px;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem}
+nav.main a:hover,nav.main a:focus-visible{background:#eef1fd;color:var(--brand-dark);text-decoration:none}
+.toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .8rem;border-radius:10px;font-size:1rem;cursor:pointer;
+}
+.toggle:hover{background:var(--brand-dark)}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#1d2f8f 0%,#2f4bd6 55%,#4b63e6 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero p{color:#dbe2ff}
+.hero-img{border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25)}
+.badge{display:inline-block;background:var(--accent);color:#231b06;font-weight:700;font-size:.8rem;padding:.28em .8em;border-radius:999px;margin-bottom:1rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.95rem}
+.btn-primary{background:var(--accent);color:#231b06}
+.btn-primary:hover{background:#f2b45c;color:#231b06;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:780px;margin-bottom:1.8rem}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(31,45,110,.16)}
+.card h3{margin-bottom:.4rem}
+.card p{margin-bottom:.5rem;font-size:.94rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* filter results */
+.filters{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.filters input{
+  flex:1 1 220px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.filters input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,75,214,.18)}
+.hint{font-size:.88rem;color:var(--ink-soft)}
+.show-grid{grid-template-columns:repeat(3,1fr)}
+.show-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.22s}
+.show-card:hover{transform:translateY(-5px)}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.show-body{padding:1rem 1.1rem 1.2rem}
+.show-body h3{font-size:1.05rem;margin-bottom:.3rem}
+.meta{font-size:.83rem;color:var(--ink-soft);margin-bottom:.5rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn[data-on="1"]{background:#eef1fd;border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+ul.ticks{list-style:none;padding:0;margin:0 0 1rem}
+ul.ticks li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem}
+ul.ticks li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .mark{color:var(--brand);transition:transform .2s}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:.2rem 0 1rem;font-size:.94rem}
+/* footer */
+footer.site{background:#141a30;color:#c5cbe4;padding:2.6rem 0 1.6rem;margin-top:0}
+footer.site h3{color:#fff;font-size:1.05rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site a{color:#c5cbe4}
+footer.site a:hover{color:#fff}
+footer.site p{color:#9aa3c4;font-size:.9rem}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-list li{margin-bottom:.45rem}
+.copy{border-top:1px solid #262e4d;margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;color:#8d96b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141a30;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* top btn */
+#top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#top.on{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .g3,.show-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .bar{flex-wrap:wrap}
+  .toggle{display:block}
+  nav.main{flex:1 0 100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem}
+  nav.main a{padding:.7rem .8rem}
+  .g3,.g2,.show-grid,.split,.stats,.foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">黑蚂蚁<span>电视影院</span></a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#screen">大屏体验</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="badge">家庭大屏 · 安静观影</span>
+        <h1>黑蚂蚁电视影院，让客厅成为一家人的私人放映厅</h1>
+        <p>黑蚂蚁电视影院专注家庭电视大屏场景，把电影、剧集与纪录片整理成清晰可选的片单，用克制的界面和稳定的播放体验，陪你把一个普通的夜晚变成一段完整的观影时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <img class="hero-img" src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="黑蚂蚁电视影院在客厅大屏上播放电影的场景" width="900" height="600" loading="eager">
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑蚂蚁电视影院是一个怎样的平台</h2>
+        <p>很多家庭都有这样一块屏幕：白天是新闻与动画，夜里则适合放一部完整的电影。黑蚂蚁电视影院围绕这块屏幕做内容整理，把适合全家一起看、适合独处时慢慢看的影片分门别类，让选择不再靠反复滑动遥控器。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>以电视为中心的组织方式</h3>
+          <p>黑蚂蚁电视影院的片单结构优先照顾大屏浏览习惯，海报尺寸、文字层级与遥控器焦点顺序都做了调整，靠坐在沙发上也能看清每一部片的类型与时长。</p>
+        </article>
+        <article class="card">
+          <h3>沉稳克制的内容气质</h3>
+          <p>平台名称取自踏实、耐心的意象。黑蚂蚁电视影院不追求花哨包装，而是把精力放在片目介绍、观看顺序与画质说明上，让每一次打开都有明确目的。</p>
+        </article>
+        <article class="card">
+          <h3>适合家庭成员共同使用</h3>
+          <p>老人看戏曲与老电影，孩子看自然纪录片，年轻人追剧集。黑蚂蚁电视影院用分区把不同成员常看的内容放在一起，减少切换与寻找的时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY / FILTER -->
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>片库精选：用标签找到今晚要看的那一部</h2>
+        <p>下面这些片单由黑蚂蚁电视影院编辑按场景与情绪整理。你可以点击标签筛选，也可以直接输入关键词，筛选结果会即时更新。</p>
+      </div>
+      <div class="filters">
+        <input type="search" id="searchBox" placeholder="搜索片名、类型或场景，例如：纪录片、亲子、深夜" aria-label="搜索片单">
+        <span class="hint" id="resultHint">共 6 个片单</span>
+      </div>
+      <div class="tags" role="group" aria-label="片单标签筛选">
+        <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="电影" aria-pressed="false">电影</button>
+        <button class="tag" data-tag="剧集" aria-pressed="false">剧集</button>
+        <button class="tag" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="tag" data-tag="亲子" aria-pressed="false">亲子</button>
+        <button class="tag" data-tag="深夜" aria-pressed="false">深夜</button>
+      </div>
+      <div class="grid show-grid" id="showGrid">
+        <article class="show-card" data-tags="电影 深夜">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院深夜电影片单中的影院放映厅" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>深夜慢电影</h3>
+            <p class="meta">电影 · 约 120 分钟 · 适合一个人</p>
+            <p>节奏舒缓、画面安静的作品合集，适合在客厅只留一盏灯的夜晚。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>128</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-tags="纪录片 亲子">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院自然纪录片片单中的森林与阳光" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>自然观察日记</h3>
+            <p class="meta">纪录片 · 单集 45 分钟 · 全家可看</p>
+            <p>从森林到湿地，用缓慢的镜头陪孩子认识自然，也给自己一点喘息的空隙。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>96</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-tags="剧集">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院剧集片单中的城市夜景" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>城市叙事剧集</h3>
+            <p class="meta">剧集 · 每集 50 分钟 · 连续观看</p>
+            <p>以城市日常为背景的剧集合集，适合下班后分几晚连续追完。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>213</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-tags="电影 亲子">
+          <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院亲子电影片单中的家庭观影氛围" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>周末亲子放映</h3>
+            <p class="meta">电影 · 约 95 分钟 · 六岁以上</p>
+            <p>画面明亮、主题温和的动画与家庭电影，控制在孩子能坐住的时长区间。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>174</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-tags="纪录片">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院纪录片片单中的山川远景" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>山河漫游记</h3>
+            <p class="meta">纪录片 · 单集 40 分钟 · 高清</p>
+            <p>以地域与人文为主线的纪录片选择，适合想要安静看点远方的时候。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>88</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="show-card" data-tags="剧集 深夜">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="黑蚂蚁电视影院短剧片单中的沙发与屏幕光影" loading="lazy" width="700" height="440">
+          <div class="show-body">
+            <h3>一集就睡的短剧</h3>
+            <p class="meta">剧集 · 每集 22 分钟 · 轻量</p>
+            <p>叙事轻、节奏稳，适合睡前只看一集，不占据第二天清晨的精神。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-on="0">♡ 喜欢 <span>142</span></button>
+              <button class="icon-btn fav" type="button" data-on="0">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyTip" hidden>没有匹配到这个关键词，试试「电影」「纪录片」或「亲子」。</p>
+    </div>
+  </section>
+
+  <!-- SCREEN EXPERIENCE -->
+  <section id="screen">
+    <div class="wrap split">
+      <div>
+        <h2>大屏体验：黑蚂蚁电视影院在客厅里的细节</h2>
+        <p>同一部电影，在手机上和电视上的观看感受并不相同。黑蚂蚁电视影院针对大屏做了几项基础工作，让人不必反复调整，也能获得稳定的观影节奏。</p>
+        <ul class="ticks">
+          <li>片名字号与信息层级按三米观看距离设计，坐在沙发主位也能轻松读清。</li>
+          <li>遥控器焦点顺序经过重排，上下左右移动不会跳位，减少误触。</li>
+          <li>播放前标注画质与音轨说明，家庭音响与电视扬声器用户都能提前判断。</li>
+          <li>片单封面统一色调，避免整页海报过亮影响夜间观看时的视觉过渡。</li>
+        </ul>
+        <p>这些细节并不显眼，但它们决定了黑蚂蚁电视影院是否真的适合每天使用。屏幕越大，越需要在信息密度上做减法。</p>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>主题片单分区</span></div>
+          <div class="stat"><b>4K</b><span>支持高清画质说明</span></div>
+          <div class="stat"><b>3m</b><span>大屏观看距离优化</span></div>
+          <div class="stat"><b>22min</b><span>最短单集剧集</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="黑蚂蚁电视影院推荐的客厅电视大屏观看环境" loading="lazy" width="900" height="700">
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观影指南：把一次家庭观影安排得更顺</h2>
+        <p>黑蚂蚁电视影院整理了四条常见建议，来自日常使用中反复遇到的场景。它们不复杂，但能让一次观影少一些中断。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>先定时长，再选影片</h3>
+          <p>工作日的晚上通常只有一个半小时，周末则可以放宽。黑蚂蚁电视影院的片单标注了大致时长，先确定能看完的长度，再挑题材，能明显减少中途暂停的次数。</p>
+        </article>
+        <article class="card">
+          <h3>字幕与音量提前设定</h3>
+          <p>老人习惯大字号字幕，孩子容易分心。开播前把字幕大小和音量调到合适档位，比中途反复调整更舒服。黑蚂蚁电视影院的介绍页会给出字幕与音轨提示。</p>
+        </article>
+        <article class="card">
+          <h3>用片单替代无限滑动</h3>
+          <p>选择困难往往不是没有内容，而是内容太多。把常看的三到四个片单固定下来，周末只在这些片单里选，黑蚂蚁电视影院的使用会轻松很多。</p>
+        </article>
+        <article class="card">
+          <h3>为不同成员留出时段</h3>
+          <p>一家人不必总是看同一部。晚间可以把大屏时间分段：前段亲子内容，后段留给成年人。黑蚂蚁电视影院的标签筛选能快速完成这种切换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>行业资讯与平台近况</h2>
+        <p>围绕家庭观影和电视大屏，这里记录黑蚂蚁电视影院的一些动态与观察。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>12 月片单更新</h3>
+          <p>黑蚂蚁电视影院在十二月的片单中增加了冬季与室内场景的主题集合，纪录片分区新增自然与人文两个子标签，方便在寒冷天气里安排室内观影。</p>
+        </article>
+        <article class="card">
+          <h3>大屏焦点顺序优化</h3>
+          <p>本轮调整把收藏与喜欢按钮的焦点位置前移，减少遥控器按键次数。黑蚂蚁电视影院在小屏与大屏两端的交互顺序也因此更接近。</p>
+        </article>
+        <article class="card">
+          <h3>家庭音频适配说明</h3>
+          <p>针对使用电视内置扬声器的家庭，黑蚂蚁电视影院补充了音轨说明，标注对白较清晰的版本，方便在深夜以低音量观看时依然能听清内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于黑蚂蚁电视影院的使用，下面是一些经常被问到的内容。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黑蚂蚁电视影院适合什么样的观看设备？<span class="mark">+</span></button>
+          <div class="faq-a"><p>以电视大屏为主，同时兼顾平板与手机。片单的排版优先适配三米左右的观看距离，其他设备上会自动收缩信息密度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子独自使用时能限定内容吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以在亲子标签中集中选择适合家庭观看的片单，再交由孩子在大屏上浏览。标签筛选只展示对应内容，减少误入其他区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么片单要强调时长？<span class="mark">+</span></button>
+          <div class="faq-a"><p>时长直接决定一次观看是否完整。黑蚂蚁电视影院把时长放在片单卡片上，是为了让选择先服从当晚可用的时间，再考虑题材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜观看时画面过亮怎么办？<span class="mark">+</span></button>
+          <div class="faq-a"><p>建议开启电视自带的低蓝光或影院模式，并把页面亮度调低。黑蚂蚁电视影院的封面统一使用偏暗色调，正是为夜间浏览做的整体考虑。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>黑蚂蚁电视影院</h3>
+        <p>一个围绕电视大屏组织片单的观影平台。我们相信选片本身就是观影的一部分，黑蚂蚁电视影院愿意把这一步做得更清楚一些。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#screen">大屏体验</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul class="foot-list">
+          <li><a href="#library">电影片单</a></li>
+          <li><a href="#library">剧集片单</a></li>
+          <li><a href="#library">纪录片片单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 黑蚂蚁电视影院 · 家庭大屏观影内容整理</span>
+      <span>关键词：黑蚂蚁电视影院 · 在线影视 · 家庭影院</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .show-card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchBox = document.getElementById('searchBox');
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchBox.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cardTags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOK = (activeTag === '全部') || cardTags.indexOf(activeTag) > -1;
+      var searchOK = q === '' || text.indexOf(q) > -1;
+      var visible = tagOK && searchOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultHint.textContent = '共 ' + shown + ' 个片单';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tags.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+
+  /* 喜欢 / 收藏 状态切换 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      var numEl = btn.querySelector('span');
+      var num = parseInt(numEl.textContent, 10);
+      btn.setAttribute('data-on', on ? '0' : '1');
+      numEl.textContent = on ? num - 1 : num + 1;
+      btn.firstChild.nodeValue = on ? '♡ 喜欢 ' : '♥ 已喜欢 ';
+      showToast(on ? '已取消喜欢' : '已加入喜欢，稍后可在片单查看');
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      btn.setAttribute('data-on', on ? '0' : '1');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已收藏该片单');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : panel.scrollHeight + 20 + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('on', window.scrollY > 480);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑蚂蚁电视影院",
+  "url": "https://www.heimayi-tv.com/",
+  "description": "黑蚂蚁电视影院专注家庭大屏观影，提供电影、剧集与纪录片的片单整理与智能筛选，覆盖客厅高清观影场景。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑蚂蚁电视影院",
+    "description": "面向家庭电视大屏的影视片单整理平台。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.heimayi-tv.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
